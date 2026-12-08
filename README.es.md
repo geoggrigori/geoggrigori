@@ -31,8 +31,8 @@
 
 ### :space_invader: &nbsp;Sobre Mí
 
-&nbsp;&nbsp;&nbsp; :technologist: &nbsp;Actualmente trabajando como Desarrolladora de Software freelance (remoto) en Timofi.\
-&nbsp;&nbsp;&nbsp; :student: &nbsp;Estudiante de Ciencias de la Computación (Promoción de Dic. 2026).\
+&nbsp;&nbsp;&nbsp; :technologist: &nbsp;Desarrolladora Full Stack abierta a nuevas oportunidades (remoto/híbrido) — última experiencia: Timofi (hasta nov. 2026).\
+&nbsp;&nbsp;&nbsp; :student: &nbsp;Licenciada en Ciencias de la Computación por la Universidade Cruzeiro do Sul (dic. 2026).\
 &nbsp;&nbsp;&nbsp; :heartbeat: &nbsp;Apasionada por la resolución de problemas, la clean architecture y las interfaces en modo oscuro.\
 &nbsp;&nbsp;&nbsp; :video_game: &nbsp;Nacida en 2004 — cuando no estoy programando, me encuentras jugando Valorant o creando contenido.\
 &nbsp;&nbsp;&nbsp; :earth_americas: &nbsp;Viviendo en São José dos Campos, SP, Brasil.

@@ -30,8 +30,8 @@
 
 ### :space_invader: &nbsp;Sobre Mim
 
-&nbsp;&nbsp;&nbsp; :technologist: &nbsp;Trabalhando atualmente como Desenvolvedora Full-Stack em meio período (remoto) na Timofi.\
-&nbsp;&nbsp;&nbsp; :student: &nbsp;Graduanda em Ciência da Computação (Turma de Dez 2026).\
+&nbsp;&nbsp;&nbsp; :technologist: &nbsp;Desenvolvedora Full Stack aberta a novas oportunidades (remoto/híbrido) — última experiência: Timofi (até nov/2026).\
+&nbsp;&nbsp;&nbsp; :student: &nbsp;Bacharela em Ciência da Computação pela Universidade Cruzeiro do Sul (dez/2026).\
 &nbsp;&nbsp;&nbsp; :heartbeat: &nbsp;Apaixonada por resolução de problemas, clean architecture e interfaces com modo escuro.\
 &nbsp;&nbsp;&nbsp; :video_game: &nbsp;Nascida em 2004, quando não estou programando, você me encontra jogando Valorant ou criando conteúdo.\
 &nbsp;&nbsp;&nbsp; :earth_americas: &nbsp;Morando em São José dos Campos, SP.
